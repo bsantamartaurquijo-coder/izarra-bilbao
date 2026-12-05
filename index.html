@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>IZARRA · La estrella que guía a los Reyes</title>
+  <meta name="description" content="Martes 5 de enero de 2027 · desde las 18:00 · Gran Vía de Bilbao. 500 drones forman la Estrella de Oriente sobre la Cabalgata de Reyes. Vota la figura del gran final.">
+  <meta name="theme-color" content="#070A1F">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="IZARRA · La estrella que guía a los Reyes">
+  <meta property="og:description" content="Martes 5 de enero de 2027 · desde las 18:00 · Gran Vía de Bilbao">
+  <meta property="og:url" content="https://bsantamartaurquijo-coder.github.io/izarra-bilbao/">
+  <meta property="og:image" content="https://bsantamartaurquijo-coder.github.io/izarra-bilbao/assets/izarra_show_poster.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Drones dibujando una gabarra sobre la ría de Bilbao">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="hero" id="inicio">
+    <canvas class="hero__canvas" id="enjambre" aria-hidden="true"></canvas>
+    <div class="hero__inner">
+      <p class="hero__tag">Cabalgata de Reyes · Bilbao</p>
+      <h1 class="hero__title">IZARRA</h1>
+      <p class="hero__claim">La estrella que guía a los Reyes</p>
+      <p class="hero__claim-eu" lang="eu">Erregeak gidatzen dituen izarra</p>
+      <p class="hero__dato"><span class="nw">Martes 5 de enero de 2027 ·</span> <span class="nw">desde las 18:00 ·</span> <span class="nw">Gran Vía de Bilbao</span></p>
+      <div class="hero__acciones">
+        <a class="btn btn--oro" href="#votacion">Vota la figura final</a>
+        <a class="btn btn--linea" href="#recorrido">Ver el recorrido</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="seccion" id="que-es" aria-labelledby="t-que-es">
+      <div class="contenedor">
+        <h2 id="t-que-es">500 drones sobre la Cabalgata</h2>
+        <p class="texto">Este año la Estrella de Oriente no se queda quieta en el cielo. 500 drones de luz aparecen en tres puntos del recorrido para guiar a Melchor, Gaspar y Baltasar hasta el Ayuntamiento. En cada parada la estrella se transforma, y a las 20:00, sobre la ría, Bilbao entera verá el gran final.</p>
+        <ul class="datos">
+          <li class="dato"><span class="dato__num">500</span> <span class="dato__txt">drones en el aire</span></li>
+          <li class="dato"><span class="dato__num">3</span> <span class="dato__txt">apariciones en ruta</span></li>
+          <li class="dato"><span class="dato__num">1</span> <span class="dato__txt">final que eliges tú</span></li>
+        </ul>
+        <p class="nota">Los drones vuelan sobre la calzada cerrada y sobre la ría, nunca encima del público.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" id="recorrido" aria-labelledby="t-recorrido">
+      <div class="contenedor recorrido">
+        <h2 id="t-recorrido" class="recorrido__titulo">Sigue a la estrella</h2>
+
+        <ol class="timeline">
+          <li class="parada">
+            <span class="parada__num" aria-hidden="true">1</span>
+            <h3 class="parada__lugar"><span class="parada__hora">18:00</span> · Plaza del Sagrado Corazón</h3>
+            <p>Despegue. El primer enjambre forma la Estrella de Oriente y guía la cabeza de la comitiva por la Gran Vía.</p>
+          </li>
+          <li class="parada">
+            <span class="parada__num" aria-hidden="true">2</span>
+            <h3 class="parada__lugar"><span class="parada__hora">18:30</span> · Plaza Moyua</h3>
+            <p>El segundo enjambre toma el relevo y la estrella se convierte en un camello que camina por el cielo.</p>
+          </li>
+          <li class="parada">
+            <span class="parada__num" aria-hidden="true">3</span>
+            <h3 class="parada__lugar"><span class="parada__hora">19:30</span> · Ayuntamiento</h3>
+            <p>Vuelve el primer enjambre, con baterías nuevas, y recibe a Sus Majestades con tres coronas.</p>
+          </li>
+          <li class="parada parada--final">
+            <span class="parada__num" aria-hidden="true">4</span>
+            <h3 class="parada__lugar"><span class="parada__hora">20:00</span> · Ría, frente al Ayuntamiento</h3>
+            <p>Gran final de 10 minutos sobre el agua con estrella, camello, coronas, regalo, la figura más votada y un ZORIONAK gigante. Suena el tema original de IZARRA.</p>
+          </li>
+        </ol>
+
+        <figure class="mapa">
+          <svg viewBox="0 0 340 260" role="img" aria-labelledby="mapa-titulo mapa-desc">
+            <title id="mapa-titulo">Mapa esquemático del recorrido</title>
+            <desc id="mapa-desc">Línea dorada desde la Plaza del Sagrado Corazón por la Gran Vía hasta la Plaza Moyua, la Plaza Circular, cruce de la ría y llegada al Ayuntamiento. El punto 4 está sobre la ría, frente al Ayuntamiento.</desc>
+            <path class="mapa__ria" d="M150 -5 C 200 55, 245 98, 345 136"/>
+            <text class="mapa__etq mapa__etq--ria" x="176" y="22">Ría</text>
+            <path class="mapa__ruta" d="M26 196 L 180 196 L 262 192 C 284 190, 292 170, 294 140 L 298 66"/>
+            <circle class="mapa__mini" cx="262" cy="192" r="4"/>
+            <text class="mapa__etq" x="218" y="226">Plaza Circular</text>
+            <text class="mapa__etq mapa__etq--gris" x="103" y="181" text-anchor="middle">Gran Vía</text>
+            <g class="mapa__punto"><circle cx="26" cy="196" r="13"/><text x="26" y="201">1</text></g>
+            <text class="mapa__etq" x="10" y="232">Sagrado Corazón</text>
+            <g class="mapa__punto"><circle cx="180" cy="196" r="13"/><text x="180" y="201">2</text></g>
+            <text class="mapa__etq" x="180" y="232" text-anchor="middle">Moyua</text>
+            <g class="mapa__punto"><circle cx="298" cy="54" r="13"/><text x="298" y="59">3</text></g>
+            <text class="mapa__etq" x="280" y="26" text-anchor="middle">Ayuntamiento</text>
+            <g class="mapa__punto mapa__punto--ria"><circle cx="252" cy="93" r="13"/><text x="252" y="98">4</text></g>
+          </svg>
+        </figure>
+
+        <p class="nota recorrido__nota">Recorrido basado en el de la Cabalgata de 2026. Horarios aproximados.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--voto" id="votacion" aria-labelledby="t-votacion">
+      <div class="contenedor">
+        <h2 id="t-votacion">Tú eliges el final</h2>
+        <p class="texto">Los drones dibujarán sobre la ría la figura más votada. Una por persona. La votación cierra el 5 de enero a las 19:00.</p>
+
+        <div class="opciones" id="opciones">
+          <button type="button" class="opcion" data-opcion="camello" aria-pressed="false">
+            <svg class="opcion__icono" data-icono="camello" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg>
+            <span class="opcion__texto">
+              <span class="opcion__nombre">Camello</span>
+              <span class="opcion__desc">El de toda la vida, cargado de regalos.</span>
+            </span>
+            <svg class="opcion__check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </button>
+          <button type="button" class="opcion" data-opcion="gabarra" aria-pressed="false">
+            <svg class="opcion__icono" data-icono="gabarra" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg>
+            <span class="opcion__texto">
+              <span class="opcion__nombre">Gabarra</span>
+              <span class="opcion__desc">Porque esto es Bilbao.</span>
+            </span>
+            <svg class="opcion__check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </button>
+          <button type="button" class="opcion" data-opcion="corazon" aria-pressed="false">
+            <svg class="opcion__icono" data-icono="corazon" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg>
+            <span class="opcion__texto">
+              <span class="opcion__nombre">Corazón</span>
+              <span class="opcion__desc">Para todas las familias de la villa.</span>
+            </span>
+            <svg class="opcion__check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </button>
+        </div>
+
+        <div class="resultados" id="resultados" aria-live="polite">
+          <div class="resultados__panel" id="resultados-panel" hidden>
+            <p class="resultados__msg" id="resultados-msg"></p>
+            <ul class="barras" id="barras"></ul>
+            <button type="button" class="btn-texto" id="cambiar-voto">Cambiar mi voto</button>
+          </div>
+        </div>
+
+        <p class="nota">Prototipo: los resultados son de demostración.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" id="video" aria-labelledby="t-video">
+      <div class="contenedor">
+        <h2 id="t-video">Así será el gran final</h2>
+        <div class="video">
+          <video id="video-show" controls playsinline preload="none" poster="assets/izarra_show_poster.jpg" src="assets/izarra_show.mp4" aria-describedby="video-pie"></video>
+          <div class="video__aviso" id="video-aviso" hidden>
+            <p>Vídeo próximamente</p>
+          </div>
+        </div>
+        <p class="nota" id="video-pie">Resumen del gran final sobre la ría. Tema original de IZARRA, de Erlea Studio.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="consejos" aria-labelledby="t-consejos">
+      <div class="contenedor">
+        <h2 id="t-consejos">Para disfrutarlo bien</h2>
+        <ul class="consejos">
+          <li class="consejo"><svg class="consejo__icono" data-icono="reloj" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><p>Llega 30 minutos antes. Los mejores sitios se llenan pronto.</p></li>
+          <li class="consejo"><svg class="consejo__icono" data-icono="vista" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><p>Mejores vistas del final: el muelle del Arenal y el Campo Volantín.</p></li>
+          <li class="consejo"><svg class="consejo__icono" data-icono="lluvia" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><p>Si hace viento o llueve, la figura más votada se proyectará en la fachada del Ayuntamiento a la misma hora.</p></li>
+          <li class="consejo"><svg class="consejo__icono" data-icono="movil" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><p>No hace falta ninguna app. Solo esta web para votar.</p></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__firma">IZARRA es un proyecto de Erlea Studio · Agencia junior de acciones y eventos multimedia</p>
+      <p class="pie__aviso">Proyecto académico ficticio para la asignatura Realización Multimedia en Publicidad, UPV/EHU. No es un evento oficial del Ayuntamiento de Bilbao.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
